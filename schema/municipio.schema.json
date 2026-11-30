@@ -1,0 +1,38 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Fontes Urbanas BR — município",
+  "type": "object",
+  "required": ["schema_version", "municipality", "state", "country", "last_checked", "sources"],
+  "properties": {
+    "schema_version": { "const": "1.0.0" },
+    "municipality": { "type": "string", "minLength": 1 },
+    "state": { "type": "string", "pattern": "^[A-Z]{2}$" },
+    "country": { "const": "BR" },
+    "last_checked": { "type": "string", "format": "date" },
+    "sources": {
+      "type": "array",
+      "minItems": 1,
+      "items": { "$ref": "#/$defs/source" }
+    }
+  },
+  "additionalProperties": false,
+  "$defs": {
+    "source": {
+      "type": "object",
+      "required": ["source_id", "title", "issuer", "scope", "source_type", "official_url", "published_on", "status", "last_checked"],
+      "properties": {
+        "source_id": { "type": "string", "pattern": "^[a-z0-9-]+$" },
+        "title": { "type": "string", "minLength": 1 },
+        "issuer": { "type": "string", "minLength": 1 },
+        "scope": { "type": "array", "minItems": 1, "items": { "enum": ["plano_diretor", "uso_ocupacao", "codigo_obras", "parcelamento", "oodc", "his", "licenciamento", "mapa", "portal"] } },
+        "source_type": { "enum": ["lei_complementar", "instrucao_normativa", "portal", "servico_geoespacial"] },
+        "official_url": { "type": "string", "format": "uri", "pattern": "^https://" },
+        "published_on": { "type": "string", "format": "date" },
+        "status": { "enum": ["vigente", "vigente_com_alteracoes", "a_confirmar", "revogada"] },
+        "last_checked": { "type": "string", "format": "date" },
+        "notes": { "type": "string" }
+      },
+      "additionalProperties": false
+    }
+  }
+}

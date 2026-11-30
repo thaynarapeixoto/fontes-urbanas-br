@@ -1,0 +1,93 @@
+{
+  "schema_version": "1.0.0",
+  "municipality": "Goiânia",
+  "state": "GO",
+  "country": "BR",
+  "last_checked": "2026-11-30",
+  "sources": [
+    {
+      "source_id": "lc-349-2022-plano-diretor",
+      "title": "Lei Complementar nº 349, de 4 de março de 2022 — Plano Diretor do Município de Goiânia",
+      "issuer": "Prefeitura de Goiânia — Secretaria Municipal da Casa Civil",
+      "scope": ["plano_diretor", "uso_ocupacao"],
+      "source_type": "lei_complementar",
+      "official_url": "https://www.goiania.go.gov.br/html/gabinete_civil/sileg/dados/legis/2022/lc_20220304_000000349.html",
+      "published_on": "2022-03-04",
+      "status": "vigente_com_alteracoes",
+      "last_checked": "2026-11-30",
+      "notes": "Consultar o texto consolidado e seus anexos antes de extrair parâmetros."
+    },
+    {
+      "source_id": "lc-363-2023-parcelamento",
+      "title": "Lei Complementar nº 363, de 12 de janeiro de 2023 — Parcelamento do solo, modificações e unificação de imóveis",
+      "issuer": "Prefeitura de Goiânia — Secretaria Municipal da Casa Civil",
+      "scope": ["parcelamento"],
+      "source_type": "lei_complementar",
+      "official_url": "https://www.goiania.go.gov.br/html/gabinete_civil/sileg/dados/legis/2023/lc_20230112_000000363.html",
+      "published_on": "2023-01-12",
+      "status": "vigente",
+      "last_checked": "2026-11-30",
+      "notes": "Aplicação indicada para imóveis na Macrozona Construída; confirmar o enquadramento territorial."
+    },
+    {
+      "source_id": "lc-364-2023-codigo-obras",
+      "title": "Lei Complementar nº 364, de 13 de janeiro de 2023 — Código de Obras e Edificações",
+      "issuer": "Prefeitura de Goiânia — Secretaria Municipal da Casa Civil",
+      "scope": ["codigo_obras", "licenciamento"],
+      "source_type": "lei_complementar",
+      "official_url": "https://www.goiania.go.gov.br/html/gabinete_civil/sileg/dados/legis/2023/lc_20230113_000000364.html",
+      "published_on": "2023-01-13",
+      "status": "vigente_com_alteracoes",
+      "last_checked": "2026-11-30",
+      "notes": "Consultar anexos e redação consolidada."
+    },
+    {
+      "source_id": "lc-373-2024-oodc",
+      "title": "Lei Complementar nº 373, de 19 de janeiro de 2024 — Outorga Onerosa do Direito de Construir",
+      "issuer": "Prefeitura de Goiânia — Secretaria Municipal da Casa Civil",
+      "scope": ["oodc"],
+      "source_type": "lei_complementar",
+      "official_url": "https://www.goiania.go.gov.br/html/gabinete_civil/sileg/dados/legis/2024/lc_20240119_000000373.html",
+      "published_on": "2024-01-19",
+      "status": "vigente_com_alteracoes",
+      "last_checked": "2026-11-30",
+      "notes": "A página oficial contém alterações posteriores; confirmar a data de vigência aplicável."
+    },
+    {
+      "source_id": "lc-379-2024-his",
+      "title": "Lei Complementar nº 379, de 12 de junho de 2024 — Habitação de Interesse Social",
+      "issuer": "Prefeitura de Goiânia — Secretaria Municipal da Casa Civil",
+      "scope": ["his", "uso_ocupacao", "codigo_obras"],
+      "source_type": "lei_complementar",
+      "official_url": "https://www.goiania.go.gov.br/html/gabinete_civil/sileg/dados/legis/2024/lc_20240612_000000379.html",
+      "published_on": "2024-06-12",
+      "status": "vigente",
+      "last_checked": "2026-11-30",
+      "notes": "Aplicável a empreendimentos HIS nas hipóteses previstas na própria norma."
+    },
+    {
+      "source_id": "seplan-legislacoes-documentos",
+      "title": "Legislações e Documentos Oficiais — SEPLAN",
+      "issuer": "Prefeitura de Goiânia — Secretaria Municipal de Planejamento e Urbanismo Estratégico",
+      "scope": ["portal"],
+      "source_type": "portal",
+      "official_url": "https://www.goiania.go.gov.br/seplan/legislacao-2/",
+      "published_on": "2024-01-01",
+      "status": "vigente",
+      "last_checked": "2026-11-30",
+      "notes": "Portal temático de acesso a legislação e documentos oficiais; a data publicada é referencial de catálogo."
+    },
+    {
+      "source_id": "siggo-plano-diretor-2022",
+      "title": "SIGGO — camada Plano Diretor 2022",
+      "issuer": "Prefeitura de Goiânia",
+      "scope": ["mapa", "uso_ocupacao"],
+      "source_type": "servico_geoespacial",
+      "official_url": "https://portalmapa.goiania.go.gov.br/servicogyn/rest/services/MapaServer/Mapa_ModeloEspacial/MapServer/0",
+      "published_on": "2022-03-04",
+      "status": "a_confirmar",
+      "last_checked": "2026-11-30",
+      "notes": "Camada de consulta. Confirmar a correspondência entre geometria, endereço, anexos legais e ato administrativo aplicável."
+    }
+  ]
+}
